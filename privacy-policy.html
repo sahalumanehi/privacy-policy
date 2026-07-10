@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WA Rescue</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            color: #1a1a2e;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e8e8e8;
+        }
+
+        p,
+        li {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        ul {
+            padding-left: 24px;
+        }
+
+        .highlight {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .lang-switch a {
+            color: #1976d2;
+            text-decoration: none;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #ddd;
+            color: #888;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="lang-switch">
+            <a onclick="switchLang('en')">English</a> |
+            <a onclick="switchLang('id')">Bahasa Indonesia</a>
+        </div>
+
+        <!-- BAHASA INDONESIA -->
+        <div id="lang-id">
+            <h1>Kebijakan Privasi</h1>
+            <p class="subtitle">WA Rescue — Terakhir diperbarui: 10 Juli 2026</p>
+
+            <h2>1. Pendahuluan</h2>
+            <p>WA Rescue ("Aplikasi", "kami") menghargai privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami
+                mengumpulkan, menggunakan, dan melindungi informasi Anda saat menggunakan aplikasi kami.</p>
+
+            <h2>2. Data yang Dikumpulkan</h2>
+            <p>Aplikasi ini mengakses notifikasi dari aplikasi perpesanan (seperti WhatsApp) yang Anda pilih untuk
+                dimonitor. Data yang disimpan meliputi:</p>
+            <ul>
+                <li><strong>Pesan teks</strong> — Isi pesan yang muncul di notifikasi</li>
+                <li><strong>Nama kontak/pengirim</strong> — Nama yang tampil di notifikasi</li>
+                <li><strong>Media lampiran</strong> — Gambar, video, atau file yang terlampir di notifikasi</li>
+                <li><strong>Timestamp</strong> — Waktu pesan diterima</li>
+                <li><strong>Nama paket aplikasi</strong> — Identitas aplikasi sumber notifikasi</li>
+            </ul>
+
+            <h2>3. Penyimpanan Data</h2>
+            <div class="highlight">
+                <strong>Semua data disimpan secara lokal di perangkat Anda.</strong> Kami tidak mengirim, mengunggah,
+                atau menyimpan data Anda di server eksternal atau cloud manapun.
+            </div>
+            <p>Data disimpan menggunakan database lokal (Room/SQLite) dan file media disimpan di penyimpanan internal
+                aplikasi yang hanya bisa diakses oleh WA Rescue.</p>
+
+            <h2>4. Berbagi Data dengan Pihak Ketiga</h2>
+            <p><strong>Kami tidak membagikan data Anda kepada pihak ketiga manapun.</strong> Tidak ada data yang dikirim
+                ke server kami, mitra iklan, atau pihak lain. Aplikasi ini tidak mengandung iklan, analytics, atau
+                tracking.</p>
+
+            <h2>5. Izin Aplikasi</h2>
+            <p>Aplikasi ini memerlukan izin berikut:</p>
+            <ul>
+                <li><strong>Akses Notifikasi</strong> — Untuk membaca dan menyelamatkan pesan dari notifikasi WhatsApp
+                    dan aplikasi lain yang Anda pilih</li>
+                <li><strong>Foreground Service</strong> — Untuk menjaga layanan tetap berjalan di latar belakang
+                    (opsional, dapat dimatikan di pengaturan)</li>
+                <li><strong>Boot Completed</strong> — Untuk memulai ulang layanan setelah perangkat di-restart</li>
+                <li><strong>Ignore Battery Optimization</strong> — Untuk mencegah sistem mematikan layanan di latar
+                    belakang</li>
+            </ul>
+
+            <h2>6. Penghapusan Data</h2>
+            <p>Anda memiliki kontrol penuh atas data Anda:</p>
+            <ul>
+                <li>Hapus pesan individual melalui layar detail chat</li>
+                <li>Hapus seluruh percakapan per kontak</li>
+                <li>Pengaturan retensi otomatis — pesan lama dihapus secara otomatis sesuai pengaturan Anda</li>
+                <li>Menghapus instalasi (uninstall) aplikasi akan menghapus semua data secara permanen</li>
+            </ul>
+
+            <h2>7. Keamanan Data</h2>
+            <p>Data disimpan di penyimpanan internal aplikasi yang dilindungi oleh sandbox keamanan Android. Aplikasi
+                lain tidak dapat mengakses data WA Rescue tanpa akses root.</p>
+
+            <h2>8. Anak-Anak</h2>
+            <p>Aplikasi ini tidak ditujukan untuk anak-anak di bawah 13 tahun. Kami tidak secara sengaja mengumpulkan
+                informasi dari anak-anak.</p>
+
+            <h2>9. Perubahan Kebijakan</h2>
+            <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan diposting di halaman ini
+                dengan tanggal pembaruan yang baru.</p>
+
+            <h2>10. Hubungi Kami</h2>
+            <p>Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, silakan hubungi kami di:</p>
+            <p>📧 Email: <strong>[sahalu.manehi@gmail.com]</strong></p>
+        </div>
+
+        <!-- ENGLISH -->
+        <div id="lang-en" style="display:none;">
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">WA Rescue — Last updated: July 10, 2026</p>
+
+            <h2>1. Introduction</h2>
+            <p>WA Rescue ("App", "we") values your privacy. This Privacy Policy explains how we collect, use, and
+                protect your information when you use our application.</p>
+
+            <h2>2. Data Collected</h2>
+            <p>This app accesses notifications from messaging apps (such as WhatsApp) that you choose to monitor. The
+                data stored includes:</p>
+            <ul>
+                <li><strong>Text messages</strong> — Message content appearing in notifications</li>
+                <li><strong>Contact/sender names</strong> — Names displayed in notifications</li>
+                <li><strong>Media attachments</strong> — Images, videos, or files attached to notifications</li>
+                <li><strong>Timestamps</strong> — Time when messages were received</li>
+                <li><strong>Application package names</strong> — Identity of the source app</li>
+            </ul>
+
+            <h2>3. Data Storage</h2>
+            <div class="highlight">
+                <strong>All data is stored locally on your device.</strong> We do not send, upload, or store your data
+                on any external server or cloud service.
+            </div>
+            <p>Data is stored using a local database (Room/SQLite) and media files are saved in the app's internal
+                storage, accessible only by WA Rescue.</p>
+
+            <h2>4. Third-Party Data Sharing</h2>
+            <p><strong>We do not share your data with any third parties.</strong> No data is sent to our servers,
+                advertising partners, or any other parties. This app contains no ads, analytics, or tracking.</p>
+
+            <h2>5. App Permissions</h2>
+            <p>This app requires the following permissions:</p>
+            <ul>
+                <li><strong>Notification Access</strong> — To read and rescue messages from WhatsApp and other apps you
+                    select</li>
+                <li><strong>Foreground Service</strong> — To keep the service running in the background (optional, can
+                    be disabled in settings)</li>
+                <li><strong>Boot Completed</strong> — To restart the service after device reboot</li>
+                <li><strong>Ignore Battery Optimization</strong> — To prevent the system from killing the background
+                    service</li>
+            </ul>
+
+            <h2>6. Data Deletion</h2>
+            <p>You have full control over your data:</p>
+            <ul>
+                <li>Delete individual messages through the chat detail screen</li>
+                <li>Delete entire conversations per contact</li>
+                <li>Automatic retention settings — old messages are automatically deleted based on your preferences</li>
+                <li>Uninstalling the app permanently deletes all data</li>
+            </ul>
+
+            <h2>7. Data Security</h2>
+            <p>Data is stored in the app's internal storage protected by Android's security sandbox. Other apps cannot
+                access WA Rescue data without root access.</p>
+
+            <h2>8. Children</h2>
+            <p>This app is not intended for children under 13. We do not knowingly collect information from children.
+            </p>
+
+            <h2>9. Policy Changes</h2>
+            <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated
+                date.</p>
+
+            <h2>10. Contact Us</h2>
+            <p>If you have questions about this Privacy Policy, please contact us at:</p>
+            <p>📧 Email: <strong>[sahalu.manehi@gmail.com]</strong></p>
+        </div>
+
+        <footer>
+            &copy; 2026 WA Rescue. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('lang-id').style.display = lang === 'id' ? 'block' : 'none';
+            document.getElementById('lang-en').style.display = lang === 'en' ? 'block' : 'none';
+        }
+    </script>
+</body>
+
+</html>
